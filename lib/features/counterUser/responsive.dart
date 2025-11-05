@@ -42,3 +42,48 @@ class Responsive extends StatelessWidget {
     }
   }
 }
+
+
+
+
+class Responsive2 {
+  /// Returns true if the device width is considered mobile
+  static bool isMobile(BuildContext context) =>
+      MediaQuery.of(context).size.width < 850;
+
+  /// Returns true if the device width is considered tablet
+  static bool isTablet(BuildContext context) =>
+      MediaQuery.of(context).size.width >= 850 &&
+      MediaQuery.of(context).size.width < 1100;
+
+  /// Returns true if the device width is considered laptop
+  static bool isLaptop(BuildContext context) =>
+      MediaQuery.of(context).size.width >= 1100;
+
+  /// Returns screen width
+  static double width(BuildContext context) =>
+      MediaQuery.of(context).size.width;
+
+  /// Returns screen height
+  static double height(BuildContext context) =>
+      MediaQuery.of(context).size.height;
+
+  /// Returns a value depending on the device type
+  static T responsiveValue<T>(
+    BuildContext context, {
+    required T mobile,
+    T? tablet,
+    required T laptop,
+  }) {
+    if (isLaptop(context)) return laptop;
+    if (isTablet(context) && tablet != null) return tablet;
+    return mobile;
+  }
+
+  /// Optional: returns a string representing the device type
+  static String deviceType(BuildContext context) {
+    if (isMobile(context)) return "mobile";
+    if (isTablet(context)) return "tablet";
+    return "laptop";
+  }
+}

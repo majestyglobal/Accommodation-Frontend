@@ -30,7 +30,9 @@
 //   }
 // }
 
+import 'package:accomodation_admin/features/accomadationModule/screen/acoomadation_home.dart';
 import 'package:accomodation_admin/features/counterUser/constants.dart';
+import 'package:accomodation_admin/features/counterUser/responsive.dart';
 import 'package:accomodation_admin/services/api_constants.dart';
 import 'package:accomodation_admin/utils/enum.dart';
 import 'package:flutter/material.dart';
@@ -53,6 +55,7 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+     
     return GetMaterialApp(
       debugShowCheckedModeBanner: false,
       navigatorKey: NavigatorKeyHelper.navigatorKey,
@@ -70,7 +73,8 @@ class MyApp extends StatelessWidget {
       // darkTheme: CustomThemes.themeDataDark(),
       // themeMode: ThemeMode.system,
       getPages: RoutePages.routes,
-      initialRoute: RoutePath.initial,
+      home: AccomodationHome(),
+      // initialRoute: RoutePath.initial,
     );
   }
 }

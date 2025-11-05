@@ -101,10 +101,10 @@ class CustomThemeData {
                 color: Colors.white,
               ),
             ),
-            bottomAppBarTheme: const BottomAppBarThemeData(
-              color: Color(0xfff4f4f4),
-              elevation: 5,
-            ),
+            // bottomAppBarTheme: const BottomAppBarThemeData(
+            //   color: Color(0xfff4f4f4),
+            //   elevation: 5,
+            // ),
             cardTheme: CardThemeData(
               color: Colors.white,
               elevation: 4,
@@ -193,10 +193,10 @@ class CustomThemeData {
               color: Colors.white,
               elevation: 0,
             ),
-            bottomAppBarTheme: const BottomAppBarThemeData(
-              color: Color(0xfff4f4f4),
-              elevation: 5,
-            ),
+            // bottomAppBarTheme: const BottomAppBarThemeData(
+            //   color: Color(0xfff4f4f4),
+            //   elevation: 5,
+            // ),
             shadowColor: const Color(0xffBDC8DF).withOpacity(0.7),
             cardTheme: CardThemeData(
               color: Colors.white,

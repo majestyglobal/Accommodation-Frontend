@@ -24,4 +24,7 @@ class ApiConstants {
   static const String roomCatCreate = "${_user}room-category"; // POST
   static const String roomCatList = "${_user}/room-category"; //get
 // static get createItmmService => "$_baseUrl$_bom$_project";
+static String uploadImage = "${_user}registration/walk-in/indian";
+static String indianReg = "${_user}registration/walk-in/indian";
+static String cformReg = "${_user}registration/walk-in/overseas";
 }
